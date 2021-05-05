@@ -1,0 +1,3 @@
+# Welcome to the tor-custom-circuits wiki!
+
+The goal of this project is to create a custom length tor circuit (>= 3 nodes), consisting of custom nodes. This is not recommended because the anonymity from tor comes from the fact that nodes are not fixed. Arbitrary circuits are created and destroyed. The purpose of this project is learnin and possible applications in research where you may want to know the latency across circuits etc.
